@@ -1262,7 +1262,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "100g",
     "price": 314,
     "normal": 316,
-    "minMonth": 8,
+    "minMonth": 11,
     "maxMonth": 2,
     "seasonMonths": null,
     "normalMonths": [
@@ -1691,7 +1691,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "100g",
     "price": 3976,
     "normal": 4405,
-    "minMonth": 6,
+    "minMonth": 12,
     "maxMonth": 10,
     "seasonMonths": null,
     "normalMonths": null
