@@ -588,7 +588,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "1개",
     "price": 1982,
     "normal": 2734,
-    "minMonth": 11,
+    "minMonth": 7,
     "maxMonth": 1,
     "seasonMonths": null,
     "normalMonths": null
