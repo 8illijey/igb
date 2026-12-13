@@ -94,7 +94,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "name": "혼식곡",
     "unit": "1kg",
     "price": 8064,
-    "normal": 7780,
+    "normal": 8045,
     "minMonth": null,
     "maxMonth": null,
     "seasonMonths": [
@@ -110,7 +110,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "name": "현미",
     "unit": "1kg",
     "price": 5491,
-    "normal": 5606,
+    "normal": 5566,
     "minMonth": null,
     "maxMonth": null,
     "seasonMonths": [
@@ -126,7 +126,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "name": "보리쌀",
     "unit": "1kg",
     "price": 4673,
-    "normal": 5005,
+    "normal": 4673,
     "minMonth": null,
     "maxMonth": null,
     "seasonMonths": [
@@ -273,7 +273,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "name": "월동배추",
     "unit": "1포기",
     "price": 3485,
-    "normal": 4611,
+    "normal": 4406,
     "minMonth": 4,
     "maxMonth": 1,
     "seasonMonths": null,
@@ -609,7 +609,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "name": "월동무",
     "unit": "1개",
     "price": 1708,
-    "normal": 2157,
+    "normal": 1995,
     "minMonth": 4,
     "maxMonth": 6,
     "seasonMonths": null,
@@ -956,7 +956,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "name": "가지",
     "unit": "3개",
     "price": 3541,
-    "normal": 3055,
+    "normal": 3283,
     "minMonth": null,
     "maxMonth": null,
     "seasonMonths": [
@@ -1431,7 +1431,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4301-21",
     "name": "한우 안심 1++등급",
     "unit": "100g",
-    "price": 19973,
+    "price": 21306,
     "normal": 15045,
     "minMonth": 5,
     "maxMonth": 11,
@@ -1455,7 +1455,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4301-21-02",
     "name": "한우 안심 1+등급",
     "unit": "100g",
-    "price": 17741,
+    "price": 19614,
     "normal": 13810,
     "minMonth": 1,
     "maxMonth": 10,
@@ -1466,7 +1466,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4301-21-03",
     "name": "한우 안심 1등급",
     "unit": "100g",
-    "price": 16322,
+    "price": 17677,
     "normal": 12769,
     "minMonth": 5,
     "maxMonth": 11,
@@ -1477,7 +1477,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4301-22",
     "name": "한우 등심 1++등급",
     "unit": "100g",
-    "price": 16547,
+    "price": 16375,
     "normal": 13219,
     "minMonth": 1,
     "maxMonth": 11,
@@ -1501,9 +1501,9 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4301-22-02",
     "name": "한우 등심 1+등급",
     "unit": "100g",
-    "price": 14189,
+    "price": 14693,
     "normal": 11697,
-    "minMonth": 3,
+    "minMonth": 1,
     "maxMonth": 10,
     "seasonMonths": null,
     "normalMonths": null
@@ -1512,7 +1512,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4301-22-03",
     "name": "한우 등심 1등급",
     "unit": "100g",
-    "price": 11993,
+    "price": 12420,
     "normal": 9664,
     "minMonth": 2,
     "maxMonth": 11,
@@ -1523,7 +1523,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4301-36",
     "name": "한우 설도 1++등급",
     "unit": "100g",
-    "price": 6007,
+    "price": 5827,
     "normal": 4819,
     "minMonth": 2,
     "maxMonth": 8,
@@ -1547,7 +1547,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4301-36-02",
     "name": "한우 설도 1+등급",
     "unit": "100g",
-    "price": 4941,
+    "price": 4567,
     "normal": 4681,
     "minMonth": 1,
     "maxMonth": 10,
@@ -1558,9 +1558,9 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4301-36-03",
     "name": "한우 설도 1등급",
     "unit": "100g",
-    "price": 4636,
+    "price": 4760,
     "normal": 4303,
-    "minMonth": 1,
+    "minMonth": 9,
     "maxMonth": 11,
     "seasonMonths": null,
     "normalMonths": null
@@ -1569,7 +1569,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4301-40",
     "name": "한우 양지 1++등급",
     "unit": "100g",
-    "price": 7997,
+    "price": 8074,
     "normal": 6294,
     "minMonth": 1,
     "maxMonth": 11,
@@ -1593,7 +1593,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4301-40-02",
     "name": "한우 양지 1+등급",
     "unit": "100g",
-    "price": 7193,
+    "price": 7270,
     "normal": 6260,
     "minMonth": 9,
     "maxMonth": 10,
@@ -1604,7 +1604,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4301-40-03",
     "name": "한우 양지 1등급",
     "unit": "100g",
-    "price": 6912,
+    "price": 7585,
     "normal": 5812,
     "minMonth": 9,
     "maxMonth": 11,
@@ -1615,7 +1615,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4301-50",
     "name": "한우 갈비 1++등급",
     "unit": "100g",
-    "price": 8651,
+    "price": 9667,
     "normal": 9135,
     "minMonth": 5,
     "maxMonth": 10,
@@ -1639,9 +1639,9 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4301-50-02",
     "name": "한우 갈비 1+등급",
     "unit": "100g",
-    "price": 7557,
+    "price": 7835,
     "normal": 7767,
-    "minMonth": 1,
+    "minMonth": 6,
     "maxMonth": 8,
     "seasonMonths": null,
     "normalMonths": null
@@ -1650,7 +1650,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4301-50-03",
     "name": "한우 갈비 1등급",
     "unit": "100g",
-    "price": 6994,
+    "price": 8024,
     "normal": 7135,
     "minMonth": 4,
     "maxMonth": 2,
@@ -1661,7 +1661,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4304-25",
     "name": "돼지고기 앞다리",
     "unit": "100g",
-    "price": 1487,
+    "price": 1590,
     "normal": 1425,
     "minMonth": 4,
     "maxMonth": 10,
@@ -1685,7 +1685,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4304-27",
     "name": "돼지고기 삼겹살",
     "unit": "100g",
-    "price": 2659,
+    "price": 2780,
     "normal": 2508,
     "minMonth": 3,
     "maxMonth": 9,
@@ -1709,7 +1709,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4304-28",
     "name": "돼지고기 갈비",
     "unit": "100g",
-    "price": 1478,
+    "price": 1557,
     "normal": 1413,
     "minMonth": 4,
     "maxMonth": 9,
@@ -1733,7 +1733,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4304-68",
     "name": "돼지고기 목심",
     "unit": "100g",
-    "price": 2485,
+    "price": 2603,
     "normal": 2325,
     "minMonth": 3,
     "maxMonth": 9,
@@ -1758,7 +1758,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "name": "키위",
     "unit": "10개",
     "price": 18300,
-    "normal": 14961,
+    "normal": 15981,
     "minMonth": null,
     "maxMonth": null,
     "seasonMonths": [
@@ -1773,7 +1773,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4401-31",
     "name": "미국산 소고기 갈비",
     "unit": "100g",
-    "price": 4937,
+    "price": 4907,
     "normal": 4346,
     "minMonth": 9,
     "maxMonth": 11,
@@ -1797,7 +1797,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4401-31-82",
     "name": "호주산 소고기 갈비",
     "unit": "100g",
-    "price": 4600,
+    "price": 5054,
     "normal": 4310,
     "minMonth": 11,
     "maxMonth": 7,
@@ -1808,7 +1808,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4401-37",
     "name": "미국산 소고기 갈비살",
     "unit": "100g",
-    "price": 5516,
+    "price": 5844,
     "normal": 4444,
     "minMonth": 5,
     "maxMonth": 11,
@@ -1843,7 +1843,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4402-27",
     "name": "수입 돼지고기 삼겹살",
     "unit": "100g",
-    "price": 1538,
+    "price": 1551,
     "normal": 1530,
     "minMonth": 4,
     "maxMonth": 12,
@@ -1864,37 +1864,46 @@ export const SEO_ITEMS: SeoItem[] = [
     ]
   },
   {
-    "key": "9901-24",
-    "name": "닭고기 절단육",
+    "key": "9901-02",
+    "name": "닭고기 육계9호",
     "unit": "1kg",
-    "price": null,
-    "normal": 8358,
-    "minMonth": 11,
-    "maxMonth": 4,
+    "price": 500,
+    "normal": null,
+    "minMonth": null,
+    "maxMonth": null,
     "seasonMonths": null,
-    "normalMonths": [
-      8230,
-      8474,
-      8418,
-      8530,
-      8598,
-      8178,
-      8644,
-      8721,
-      9660,
-      8305,
-      8304,
-      8155
-    ]
+    "normalMonths": null
+  },
+  {
+    "key": "9901-04",
+    "name": "닭고기 육계11호",
+    "unit": "1kg",
+    "price": 373,
+    "normal": null,
+    "minMonth": null,
+    "maxMonth": null,
+    "seasonMonths": null,
+    "normalMonths": null
+  },
+  {
+    "key": "9901-05",
+    "name": "닭고기 육계12호",
+    "unit": "1kg",
+    "price": 533,
+    "normal": null,
+    "minMonth": null,
+    "maxMonth": null,
+    "seasonMonths": null,
+    "normalMonths": null
   },
   {
     "key": "9901-99",
     "name": "닭고기 육계",
     "unit": "1kg",
-    "price": 5150,
+    "price": 4687,
     "normal": 5500,
     "minMonth": 11,
-    "maxMonth": 5,
+    "maxMonth": 4,
     "seasonMonths": null,
     "normalMonths": [
       5688,
@@ -1915,9 +1924,9 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "9903-21",
     "name": "계란 10구",
     "unit": "10구",
-    "price": 4064,
+    "price": 4098,
     "normal": 3503,
-    "minMonth": 3,
+    "minMonth": 4,
     "maxMonth": 6,
     "seasonMonths": null,
     "normalMonths": [
@@ -1939,7 +1948,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "9903-23",
     "name": "계란 30구",
     "unit": "30구",
-    "price": 7038,
+    "price": 6405,
     "normal": 6674,
     "minMonth": 2,
     "maxMonth": 6,
@@ -1963,7 +1972,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "9908-01",
     "name": "우유",
     "unit": "1L",
-    "price": 2932,
+    "price": 2911,
     "normal": 2934,
     "minMonth": 5,
     "maxMonth": 9,
@@ -2000,12 +2009,40 @@ export const SEO_RECIPES: SeoRecipe[] = [
     "title": "닭가슴살 두부선"
   },
   {
+    "slug": "돼지고기-숙주덮밥",
+    "title": "돼지고기 숙주덮밥"
+  },
+  {
+    "slug": "함박스테이크",
+    "title": "함박스테이크"
+  },
+  {
+    "slug": "나가사키부대찌개",
+    "title": "나가사키부대찌개"
+  },
+  {
+    "slug": "꽃밥",
+    "title": "꽃밥"
+  },
+  {
     "slug": "닭고기채소스파게티",
     "title": "닭고기채소스파게티"
   },
   {
     "slug": "파프리카볶음밥",
     "title": "파프리카볶음밥"
+  },
+  {
+    "slug": "토마토두루치기",
+    "title": "토마토두루치기"
+  },
+  {
+    "slug": "완자된장국",
+    "title": "완자된장국"
+  },
+  {
+    "slug": "굴림만두된장국",
+    "title": "굴림만두된장국"
   },
   {
     "slug": "닭고기라이스롤",
@@ -2060,59 +2097,31 @@ export const SEO_RECIPES: SeoRecipe[] = [
     "title": "치킨완자스프"
   },
   {
+    "slug": "양배추감자전",
+    "title": "양배추감자전"
+  },
+  {
+    "slug": "코코넛밀크카레",
+    "title": "코코넛밀크카레"
+  },
+  {
+    "slug": "오색볶음면",
+    "title": "오색볶음면"
+  },
+  {
+    "slug": "맥적구이",
+    "title": "맥적구이"
+  },
+  {
+    "slug": "오렌지마리네이드-돼지고기",
+    "title": "오렌지마리네이드 돼지고기"
+  },
+  {
+    "slug": "견과류통삼겹살찜",
+    "title": "견과류통삼겹살찜"
+  },
+  {
     "slug": "닭고기스테이크",
     "title": "닭고기스테이크"
-  },
-  {
-    "slug": "세가지샐러드",
-    "title": "세가지샐러드"
-  },
-  {
-    "slug": "닭고기-완자삼계죽",
-    "title": "닭고기 완자삼계죽"
-  },
-  {
-    "slug": "감닭떡갈비",
-    "title": "감닭떡갈비"
-  },
-  {
-    "slug": "미역볶음밥",
-    "title": "미역볶음밥"
-  },
-  {
-    "slug": "닭가슴살청포묵비빔밥",
-    "title": "닭가슴살청포묵비빔밥"
-  },
-  {
-    "slug": "닭고기볶음밥",
-    "title": "닭고기볶음밥"
-  },
-  {
-    "slug": "깐풍파스타",
-    "title": "깐풍파스타"
-  },
-  {
-    "slug": "양송이크림볶음밥",
-    "title": "양송이크림볶음밥"
-  },
-  {
-    "slug": "둥지튀김",
-    "title": "둥지튀김"
-  },
-  {
-    "slug": "호박잎삼계",
-    "title": "호박잎삼계"
-  },
-  {
-    "slug": "룰룰랄라",
-    "title": "룰룰랄라"
-  },
-  {
-    "slug": "초계탕",
-    "title": "초계탕"
-  },
-  {
-    "slug": "봄옷을-입은-닭",
-    "title": "봄옷을 입은 닭"
   }
 ];
