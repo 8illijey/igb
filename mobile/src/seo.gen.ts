@@ -21,202 +21,135 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "111-01",
     "name": "쌀 20kg",
     "unit": "20kg",
-    "price": 62669,
-    "normal": 58319,
+    "price": 63488,
+    "normal": 55536,
     "minMonth": 8,
     "maxMonth": 11,
     "seasonMonths": null,
-    "normalMonths": [
-      54287,
-      53777,
-      52971,
-      51993,
-      53247,
-      53578,
-      53992,
-      54292,
-      53620,
-      54147,
-      55158,
-      55404
-    ]
+    "normalMonths": null
   },
   {
     "key": "111-10",
     "name": "쌀 10kg",
     "unit": "10kg",
-    "price": 36388,
-    "normal": 31018,
+    "price": 35300,
+    "normal": 29610,
     "minMonth": 8,
     "maxMonth": 3,
     "seasonMonths": null,
-    "normalMonths": [
-      29690,
-      29007,
-      28691,
-      29060,
-      29086,
-      28501,
-      28556,
-      27912,
-      29856,
-      31845,
-      30226,
-      30354
-    ]
+    "normalMonths": null
   },
   {
     "key": "112-01",
     "name": "찹쌀",
     "unit": "1kg",
-    "price": 5204,
-    "normal": 4475,
+    "price": 4584,
+    "normal": 4043,
     "minMonth": 7,
     "maxMonth": 5,
     "seasonMonths": null,
-    "normalMonths": [
-      4383,
-      4326,
-      4431,
-      4215,
-      4310,
-      4283,
-      4220,
-      4285,
-      4240,
-      4236,
-      4244,
-      4373
-    ]
+    "normalMonths": null
+  },
+  {
+    "key": "113-01",
+    "name": "혼식곡",
+    "unit": "1kg",
+    "price": 7824,
+    "normal": null,
+    "minMonth": null,
+    "maxMonth": null,
+    "seasonMonths": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "normalMonths": null
+  },
+  {
+    "key": "115-01",
+    "name": "현미",
+    "unit": "1kg",
+    "price": 5552,
+    "normal": null,
+    "minMonth": null,
+    "maxMonth": null,
+    "seasonMonths": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "normalMonths": null
+  },
+  {
+    "key": "121-04",
+    "name": "보리쌀",
+    "unit": "1kg",
+    "price": 4987,
+    "normal": null,
+    "minMonth": null,
+    "maxMonth": null,
+    "seasonMonths": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "normalMonths": null
   },
   {
     "key": "141-01",
     "name": "콩",
     "unit": "500g",
-    "price": 5052,
-    "normal": 5048,
+    "price": 4877,
+    "normal": 5216,
     "minMonth": 2,
     "maxMonth": 11,
     "seasonMonths": null,
-    "normalMonths": [
-      5113,
-      5159,
-      5159,
-      5137,
-      5124,
-      5249,
-      5284,
-      5215,
-      5110,
-      5184,
-      5064,
-      5099
-    ]
+    "normalMonths": null
   },
   {
     "key": "142-00",
     "name": "팥",
     "unit": "500g",
-    "price": 13395,
-    "normal": 10958,
+    "price": 9532,
+    "normal": 7652,
     "minMonth": 12,
     "maxMonth": 8,
     "seasonMonths": null,
-    "normalMonths": [
-      8909,
-      8846,
-      9309,
-      9550,
-      9432,
-      9391,
-      9405,
-      9501,
-      9395,
-      9357,
-      9326,
-      9740
-    ]
+    "normalMonths": null
   },
   {
     "key": "143-00",
     "name": "녹두",
     "unit": "500g",
-    "price": 11771,
-    "normal": 11840,
+    "price": 11331,
+    "normal": 11841,
     "minMonth": 2,
     "maxMonth": 11,
     "seasonMonths": null,
-    "normalMonths": [
-      12661,
-      12686,
-      13031,
-      12675,
-      12748,
-      12749,
-      12391,
-      12436,
-      12366,
-      12828,
-      12701,
-      12743
-    ]
+    "normalMonths": null
   },
   {
     "key": "151-00",
     "name": "고구마",
     "unit": "1kg",
-    "price": 5697,
-    "normal": 5025,
+    "price": 4789,
+    "normal": 5164,
     "minMonth": 11,
-    "maxMonth": 5,
+    "maxMonth": 6,
     "seasonMonths": null,
-    "normalMonths": [
-      4961,
-      4854,
-      4894,
-      4974,
-      5091,
-      5000,
-      5152,
-      5416,
-      5193,
-      4913,
-      4803,
-      4709
-    ]
+    "normalMonths": null
   },
   {
     "key": "152-01",
-    "name": "감자 수미(노지)",
+    "name": "감자",
     "unit": "100g",
-    "price": 437,
-    "normal": 366,
+    "price": 339,
+    "normal": 378,
     "minMonth": 9,
     "maxMonth": 4,
-    "seasonMonths": null,
-    "normalMonths": [
-      327,
-      378,
-      394,
-      425,
-      474,
-      396,
-      311,
-      299,
-      305,
-      315,
-      316,
-      343
-    ]
-  },
-  {
-    "key": "152-04",
-    "name": "감자 수미(시설)",
-    "unit": "100g",
-    "price": 641,
-    "normal": null,
-    "minMonth": null,
-    "maxMonth": null,
     "seasonMonths": null,
     "normalMonths": null
   },
@@ -224,10 +157,10 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "211-03",
     "name": "가을배추",
     "unit": "1포기",
-    "price": 3143,
-    "normal": 3792,
+    "price": 3153,
+    "normal": 3141,
     "minMonth": 11,
-    "maxMonth": 1,
+    "maxMonth": 9,
     "seasonMonths": null,
     "normalMonths": null
   },
@@ -235,8 +168,8 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "211-06",
     "name": "월동배추",
     "unit": "1포기",
-    "price": 3623,
-    "normal": 4202,
+    "price": 3608,
+    "normal": 3270,
     "minMonth": 12,
     "maxMonth": 1,
     "seasonMonths": null,
@@ -246,128 +179,63 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "212-00",
     "name": "양배추",
     "unit": "1포기",
-    "price": 3464,
-    "normal": 4189,
+    "price": 3610,
+    "normal": 3484,
     "minMonth": 5,
     "maxMonth": 10,
     "seasonMonths": null,
-    "normalMonths": [
-      3713,
-      3638,
-      3714,
-      4150,
-      4472,
-      3521,
-      3457,
-      3869,
-      3936,
-      4195,
-      3821,
-      3330
-    ]
+    "normalMonths": null
   },
   {
     "key": "213-00",
     "name": "시금치",
     "unit": "100g",
-    "price": 1137,
-    "normal": 855,
+    "price": 1144,
+    "normal": 698,
     "minMonth": 4,
     "maxMonth": 9,
     "seasonMonths": null,
-    "normalMonths": [
-      794,
-      916,
-      724,
-      619,
-      667,
-      798,
-      1546,
-      2404,
-      2412,
-      1304,
-      888,
-      774
-    ]
+    "normalMonths": null
   },
   {
     "key": "214-01",
     "name": "적상추",
     "unit": "100g",
-    "price": 1321,
-    "normal": 964,
+    "price": 1384,
+    "normal": 973,
     "minMonth": 5,
     "maxMonth": 9,
     "seasonMonths": null,
-    "normalMonths": [
-      1053,
-      983,
-      840,
-      811,
-      816,
-      876,
-      1527,
-      1715,
-      1782,
-      1455,
-      1157,
-      953
-    ]
+    "normalMonths": null
   },
   {
     "key": "214-02",
     "name": "청상추",
     "unit": "100g",
-    "price": 1379,
-    "normal": 1046,
+    "price": 1460,
+    "normal": 1035,
     "minMonth": 5,
     "maxMonth": 9,
     "seasonMonths": null,
-    "normalMonths": [
-      1166,
-      1106,
-      992,
-      950,
-      971,
-      1023,
-      1669,
-      1860,
-      1917,
-      1594,
-      1278,
-      1041
-    ]
+    "normalMonths": null
   },
   {
     "key": "215-00",
     "name": "얼갈이배추",
     "unit": "1kg",
-    "price": 3217,
-    "normal": 2930,
+    "price": 3321,
+    "normal": 2967,
     "minMonth": 10,
     "maxMonth": 2,
     "seasonMonths": null,
-    "normalMonths": [
-      3295,
-      3746,
-      3338,
-      2865,
-      2423,
-      2327,
-      3471,
-      4123,
-      3938,
-      3107,
-      3162,
-      3208
-    ]
+    "normalMonths": null
   },
   {
     "key": "216-00",
     "name": "갓",
     "unit": "1kg",
-    "price": 3940,
-    "normal": 5790,
+    "price": 4172,
+    "normal": 4204,
     "minMonth": null,
     "maxMonth": null,
     "seasonMonths": [
@@ -381,176 +249,85 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "221-00",
     "name": "수박",
     "unit": "1개",
-    "price": 22406,
-    "normal": 24361,
+    "price": 23075,
+    "normal": 23074,
     "minMonth": 11,
     "maxMonth": 3,
     "seasonMonths": null,
-    "normalMonths": [
-      25313,
-      26725,
-      26981,
-      23909,
-      20050,
-      19496,
-      21832,
-      26461,
-      24707,
-      21974,
-      23391,
-      26204
-    ]
+    "normalMonths": null
   },
   {
     "key": "223-01",
     "name": "가시오이",
     "unit": "10개",
-    "price": 24327,
-    "normal": 14852,
+    "price": 25886,
+    "normal": 14421,
     "minMonth": 6,
     "maxMonth": 1,
     "seasonMonths": null,
-    "normalMonths": [
-      20154,
-      21537,
-      20439,
-      15614,
-      11806,
-      11664,
-      15438,
-      16069,
-      16753,
-      16462,
-      17466,
-      18461
-    ]
+    "normalMonths": null
   },
   {
     "key": "223-02",
     "name": "다다기오이",
     "unit": "10개",
-    "price": 17852,
-    "normal": 11989,
+    "price": 18393,
+    "normal": 11153,
     "minMonth": 6,
     "maxMonth": 12,
     "seasonMonths": null,
-    "normalMonths": [
-      11147,
-      11099,
-      9832,
-      7223,
-      6035,
-      5713,
-      8061,
-      9489,
-      10657,
-      10152,
-      9681,
-      10247
-    ]
+    "normalMonths": null
   },
   {
     "key": "223-03",
     "name": "취청오이",
     "unit": "10개",
-    "price": 19820,
-    "normal": 15568,
+    "price": 20992,
+    "normal": 14256,
     "minMonth": 10,
     "maxMonth": 1,
     "seasonMonths": null,
-    "normalMonths": [
-      16060,
-      16845,
-      15532,
-      13356,
-      10876,
-      10281,
-      13514,
-      14094,
-      14648,
-      13581,
-      15555,
-      15575
-    ]
+    "normalMonths": null
   },
   {
     "key": "224-01",
     "name": "애호박",
     "unit": "1개",
-    "price": 2823,
-    "normal": 1724,
+    "price": 2828,
+    "normal": 1897,
     "minMonth": 5,
     "maxMonth": 2,
     "seasonMonths": null,
-    "normalMonths": [
-      2162,
-      2251,
-      2023,
-      1440,
-      1139,
-      1144,
-      1128,
-      1377,
-      1743,
-      1508,
-      1506,
-      1623
-    ]
+    "normalMonths": null
   },
   {
     "key": "224-02",
     "name": "쥬키니호박",
     "unit": "1개",
-    "price": 3001,
-    "normal": 1813,
+    "price": 3072,
+    "normal": 2175,
     "minMonth": 5,
     "maxMonth": 12,
     "seasonMonths": null,
-    "normalMonths": [
-      2157,
-      2437,
-      2327,
-      1746,
-      1499,
-      1509,
-      1685,
-      2208,
-      2462,
-      2317,
-      2237,
-      2057
-    ]
+    "normalMonths": null
   },
   {
     "key": "225-00",
     "name": "토마토",
     "unit": "1kg",
     "price": 3643,
-    "normal": 6728,
+    "normal": 5791,
     "minMonth": 7,
     "maxMonth": 9,
     "seasonMonths": null,
-    "normalMonths": [
-      5209,
-      5817,
-      6202,
-      5326,
-      4562,
-      3856,
-      4346,
-      5586,
-      7419,
-      8854,
-      6972,
-      5484
-    ]
+    "normalMonths": null
   },
   {
     "key": "226-00",
     "name": "딸기",
     "unit": "500g",
-    "price": 10549,
-    "normal": 11834,
+    "price": 10744,
+    "normal": 10757,
     "minMonth": 5,
     "maxMonth": 11,
     "seasonMonths": null,
@@ -560,8 +337,8 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "231-03",
     "name": "가을무",
     "unit": "1개",
-    "price": 1913,
-    "normal": 2453,
+    "price": 2063,
+    "normal": 1800,
     "minMonth": 11,
     "maxMonth": 1,
     "seasonMonths": null,
@@ -571,8 +348,8 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "231-06",
     "name": "월동무",
     "unit": "1개",
-    "price": 1874,
-    "normal": 2167,
+    "price": 1887,
+    "normal": 1769,
     "minMonth": 4,
     "maxMonth": 6,
     "seasonMonths": null,
@@ -582,343 +359,161 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "232-01",
     "name": "당근",
     "unit": "1kg",
-    "price": 4556,
-    "normal": 4293,
-    "minMonth": 12,
-    "maxMonth": 5,
+    "price": 4578,
+    "normal": 3604,
+    "minMonth": 4,
+    "maxMonth": 11,
     "seasonMonths": null,
-    "normalMonths": [
-      3413,
-      3663,
-      3714,
-      3951,
-      3615,
-      3309,
-      3229,
-      3552,
-      4279,
-      4530,
-      4279,
-      3534
-    ]
+    "normalMonths": null
   },
   {
     "key": "233-00",
     "name": "열무",
     "unit": "1kg",
-    "price": 3128,
-    "normal": 3667,
+    "price": 3153,
+    "normal": 3911,
     "minMonth": 10,
     "maxMonth": 2,
     "seasonMonths": null,
-    "normalMonths": [
-      3304,
-      3605,
-      3330,
-      2823,
-      2484,
-      2373,
-      3655,
-      4146,
-      3950,
-      3304,
-      3507,
-      3520
-    ]
+    "normalMonths": null
   },
   {
     "key": "241-00",
     "name": "건고추",
     "unit": "600g",
     "price": 17338,
-    "normal": 17875,
+    "normal": 16208,
     "minMonth": 11,
     "maxMonth": 8,
     "seasonMonths": null,
-    "normalMonths": [
-      19652,
-      20093,
-      21162,
-      20518,
-      20972,
-      21136,
-      21141,
-      20858,
-      18444,
-      17391,
-      18153,
-      19305
-    ]
+    "normalMonths": null
   },
   {
     "key": "242-00",
     "name": "풋고추(녹광 등)",
     "unit": "100g",
-    "price": 1766,
-    "normal": 1345,
+    "price": 1787,
+    "normal": 1117,
     "minMonth": 12,
     "maxMonth": 2,
     "seasonMonths": null,
-    "normalMonths": [
-      1532,
-      2115,
-      2103,
-      1717,
-      1479,
-      1456,
-      1735,
-      1619,
-      1734,
-      1701,
-      1728,
-      1283
-    ]
+    "normalMonths": null
   },
   {
     "key": "242-02",
     "name": "꽈리고추",
     "unit": "100g",
-    "price": 1755,
-    "normal": 1376,
+    "price": 1879,
+    "normal": 1318,
     "minMonth": 8,
     "maxMonth": 2,
     "seasonMonths": null,
-    "normalMonths": [
-      1474,
-      1638,
-      1462,
-      1304,
-      1184,
-      1147,
-      1255,
-      1197,
-      1512,
-      1487,
-      1229,
-      1160
-    ]
+    "normalMonths": null
   },
   {
     "key": "242-03",
     "name": "청양고추",
     "unit": "100g",
-    "price": 1540,
-    "normal": 1259,
+    "price": 1744,
+    "normal": 1100,
     "minMonth": 8,
     "maxMonth": 2,
     "seasonMonths": null,
-    "normalMonths": [
-      1191,
-      1557,
-      1412,
-      918,
-      831,
-      889,
-      1039,
-      968,
-      1152,
-      1083,
-      1017,
-      1003
-    ]
+    "normalMonths": null
   },
   {
     "key": "242-04",
     "name": "오이맛고추",
     "unit": "100g",
-    "price": 1278,
-    "normal": 1119,
+    "price": 1340,
+    "normal": 948,
     "minMonth": 11,
     "maxMonth": 2,
     "seasonMonths": null,
-    "normalMonths": [
-      1460,
-      1779,
-      1603,
-      1140,
-      1016,
-      995,
-      1207,
-      1116,
-      1325,
-      1234,
-      1125,
-      1061
-    ]
+    "normalMonths": null
   },
   {
     "key": "243-00",
     "name": "붉은고추",
     "unit": "100g",
-    "price": 2067,
-    "normal": 2792,
+    "price": 2071,
+    "normal": 1767,
     "minMonth": 11,
     "maxMonth": 3,
     "seasonMonths": null,
-    "normalMonths": [
-      1608,
-      1594,
-      2177,
-      2765,
-      2003,
-      1823,
-      1638,
-      1429,
-      1546,
-      1813,
-      1830,
-      2009
-    ]
+    "normalMonths": null
   },
   {
     "key": "245-00",
     "name": "양파",
     "unit": "1kg",
-    "price": 2423,
-    "normal": 2080,
+    "price": 2501,
+    "normal": 2428,
     "minMonth": 7,
     "maxMonth": 1,
     "seasonMonths": null,
-    "normalMonths": [
-      2283,
-      2452,
-      2805,
-      2556,
-      2013,
-      1953,
-      1910,
-      1969,
-      2017,
-      2146,
-      1969,
-      2129
-    ]
+    "normalMonths": null
   },
   {
     "key": "246-00",
     "name": "대파",
     "unit": "1kg",
-    "price": 3383,
-    "normal": 3829,
+    "price": 3364,
+    "normal": 3469,
     "minMonth": 11,
     "maxMonth": 12,
     "seasonMonths": null,
-    "normalMonths": [
-      3182,
-      3407,
-      3154,
-      2355,
-      2527,
-      2463,
-      2571,
-      2846,
-      2791,
-      2958,
-      2984,
-      3288
-    ]
+    "normalMonths": null
   },
   {
     "key": "246-02",
     "name": "쪽파",
     "unit": "1kg",
-    "price": 7111,
-    "normal": 10122,
+    "price": 7415,
+    "normal": 7962,
     "minMonth": 11,
     "maxMonth": 8,
     "seasonMonths": null,
-    "normalMonths": [
-      9820,
-      9351,
-      6050,
-      4981,
-      6331,
-      7945,
-      9900,
-      10392,
-      8674,
-      8738,
-      7097,
-      8008
-    ]
+    "normalMonths": null
   },
   {
     "key": "247-00",
     "name": "생강",
     "unit": "1kg",
-    "price": 12535,
-    "normal": 12751,
+    "price": 12746,
+    "normal": 12073,
     "minMonth": 11,
     "maxMonth": 6,
     "seasonMonths": null,
-    "normalMonths": [
-      12222,
-      12455,
-      12571,
-      13054,
-      13248,
-      13414,
-      13832,
-      14110,
-      14594,
-      12701,
-      9734,
-      12902
-    ]
+    "normalMonths": null
   },
   {
     "key": "248-00",
     "name": "국산고춧가루",
     "unit": "1kg",
     "price": 30566,
-    "normal": 31479,
+    "normal": 31550,
     "minMonth": 11,
     "maxMonth": 8,
     "seasonMonths": null,
-    "normalMonths": [
-      34155,
-      35695,
-      35199,
-      34800,
-      35542,
-      36030,
-      36617,
-      36475,
-      36658,
-      35883,
-      31895,
-      32246
-    ]
+    "normalMonths": null
   },
   {
     "key": "248-01",
     "name": "중국고춧가루",
     "unit": "1kg",
     "price": 13573,
-    "normal": 13423,
+    "normal": 12707,
     "minMonth": 1,
     "maxMonth": 11,
     "seasonMonths": null,
-    "normalMonths": [
-      13029,
-      13017,
-      13022,
-      13236,
-      13338,
-      13333,
-      13333,
-      13333,
-      13333,
-      13554,
-      13733,
-      13724
-    ]
+    "normalMonths": null
   },
   {
     "key": "251-00",
     "name": "가지",
     "unit": "3개",
-    "price": 5024,
+    "price": 5255,
     "normal": null,
     "minMonth": null,
     "maxMonth": null,
@@ -934,55 +529,29 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "252-00",
     "name": "미나리",
     "unit": "100g",
-    "price": 1898,
-    "normal": 1692,
+    "price": 1916,
+    "normal": 1461,
     "minMonth": 5,
     "maxMonth": 2,
     "seasonMonths": null,
-    "normalMonths": [
-      1625,
-      1629,
-      1416,
-      1194,
-      1096,
-      1083,
-      1337,
-      1666,
-      1848,
-      1907,
-      1519,
-      1708
-    ]
+    "normalMonths": null
   },
   {
     "key": "253-00",
     "name": "깻잎",
     "unit": "50g",
-    "price": 1668,
-    "normal": 1324,
+    "price": 1682,
+    "normal": 1156,
     "minMonth": 7,
     "maxMonth": 9,
     "seasonMonths": null,
-    "normalMonths": [
-      1524,
-      1437,
-      1312,
-      1191,
-      1225,
-      1110,
-      1131,
-      1464,
-      1755,
-      1572,
-      1340,
-      1289
-    ]
+    "normalMonths": null
   },
   {
     "key": "254-00",
     "name": "부추",
     "unit": "100g",
-    "price": 1292,
+    "price": 1306,
     "normal": null,
     "minMonth": null,
     "maxMonth": null,
@@ -998,218 +567,120 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "255-00",
     "name": "피망",
     "unit": "100g",
-    "price": 2071,
-    "normal": 1329,
+    "price": 2128,
+    "normal": 1148,
     "minMonth": 8,
     "maxMonth": 2,
     "seasonMonths": null,
-    "normalMonths": [
-      1842,
-      2049,
-      1847,
-      1502,
-      1293,
-      1283,
-      1194,
-      1081,
-      1451,
-      1395,
-      1472,
-      1343
-    ]
+    "normalMonths": null
   },
   {
     "key": "256-00",
     "name": "파프리카",
     "unit": "1개",
-    "price": 1553,
-    "normal": 1675,
+    "price": 1616,
+    "normal": 1495,
     "minMonth": 7,
     "maxMonth": 2,
     "seasonMonths": null,
-    "normalMonths": [
-      1799,
-      2031,
-      1855,
-      1561,
-      1297,
-      1170,
-      1126,
-      1624,
-      1986,
-      1798,
-      1437,
-      1375
-    ]
+    "normalMonths": null
   },
   {
     "key": "257-00",
     "name": "멜론",
     "unit": "1개",
-    "price": 13176,
-    "normal": 14207,
-    "minMonth": null,
-    "maxMonth": null,
-    "seasonMonths": [
-      12,
-      1,
-      2,
-      3
-    ],
-    "normalMonths": [
-      14324,
-      14600,
-      15912,
-      14858,
-      12619,
-      9913,
-      8631,
-      9133,
-      9769,
-      9703,
-      10067,
-      13849
-    ]
+    "price": 13146,
+    "normal": 12840,
+    "minMonth": 8,
+    "maxMonth": 2,
+    "seasonMonths": null,
+    "normalMonths": null
   },
   {
     "key": "258-01",
     "name": "깐마늘(국산)",
     "unit": "1kg",
-    "price": 10741,
-    "normal": 9910,
+    "price": 11313,
+    "normal": 11377,
     "minMonth": 2,
     "maxMonth": 6,
     "seasonMonths": null,
-    "normalMonths": [
-      9737,
-      9853,
-      10090,
-      10515,
-      10392,
-      10232,
-      10198,
-      10189,
-      9920,
-      10144,
-      9506,
-      10065
-    ]
+    "normalMonths": null
   },
   {
     "key": "279-00",
     "name": "알배기배추",
     "unit": "1포기",
-    "price": 2449,
-    "normal": 2829,
+    "price": 2450,
+    "normal": 2776,
     "minMonth": 7,
     "maxMonth": 9,
     "seasonMonths": null,
-    "normalMonths": [
-      2542,
-      2807,
-      3118,
-      3189,
-      2731,
-      2018,
-      2606,
-      3677,
-      4585,
-      3984,
-      3129,
-      2467
-    ]
+    "normalMonths": null
   },
   {
     "key": "280-00",
     "name": "브로콜리",
     "unit": "1개",
-    "price": 2025,
-    "normal": 2117,
+    "price": 2052,
+    "normal": 1635,
     "minMonth": 7,
     "maxMonth": 9,
     "seasonMonths": null,
-    "normalMonths": [
-      2228,
-      2371,
-      2728,
-      3383,
-      2637,
-      1895,
-      2228,
-      3053,
-      4102,
-      3833,
-      3150,
-      2303
-    ]
+    "normalMonths": null
   },
   {
     "key": "411-05",
     "name": "후지사과",
     "unit": "10개",
-    "price": 28070,
-    "normal": 27162,
+    "price": 19271,
+    "normal": 25697,
     "minMonth": 11,
     "maxMonth": 2,
     "seasonMonths": null,
-    "normalMonths": [
-      22677,
-      23750,
-      23483,
-      23046,
-      24698,
-      26387,
-      26354,
-      27003,
-      26369,
-      29803,
-      20714,
-      21922
-    ]
+    "normalMonths": null
+  },
+  {
+    "key": "411-08",
+    "name": "사과 시나노골드",
+    "unit": "10개",
+    "price": 16278,
+    "normal": null,
+    "minMonth": 12,
+    "maxMonth": 2,
+    "seasonMonths": null,
+    "normalMonths": null
   },
   {
     "key": "412-01",
     "name": "배",
     "unit": "10개",
-    "price": 35485,
-    "normal": 32998,
-    "minMonth": 11,
-    "maxMonth": 7,
-    "seasonMonths": null,
-    "normalMonths": [
-      32014,
-      35188,
-      36842,
-      36111,
-      37006,
-      35423,
-      35907,
-      36233,
-      28262,
-      27256,
-      25500,
-      28316
-    ]
-  },
-  {
-    "key": "414-12",
-    "name": "샤인머스켓포도",
-    "unit": "2kg",
-    "price": 17272,
-    "normal": 17205,
+    "price": 28512,
+    "normal": 31623,
     "minMonth": 11,
     "maxMonth": 7,
     "seasonMonths": null,
     "normalMonths": null
   },
   {
-    "key": "415-02",
+    "key": "414-12",
+    "name": "샤인머스켓포도",
+    "unit": "2kg",
+    "price": 13070,
+    "normal": 26559,
+    "minMonth": 11,
+    "maxMonth": 7,
+    "seasonMonths": null,
+    "normalMonths": null
+  },
+  {
+    "key": "415-01",
     "name": "감귤",
     "unit": "10개",
-    "price": 9380,
-    "normal": null,
-    "minMonth": null,
-    "maxMonth": null,
+    "price": 3276,
+    "normal": 3209,
+    "minMonth": 10,
+    "maxMonth": 2,
     "seasonMonths": null,
     "normalMonths": null
   },
@@ -1217,8 +688,8 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "416-00",
     "name": "단감",
     "unit": "5개",
-    "price": 6318,
-    "normal": 7323,
+    "price": 6551,
+    "normal": 7278,
     "minMonth": 11,
     "maxMonth": 2,
     "seasonMonths": null,
@@ -1228,34 +699,10 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "418-02",
     "name": "바나나",
     "unit": "100g",
-    "price": 332,
-    "normal": 313,
+    "price": 299,
+    "normal": 310,
     "minMonth": 11,
     "maxMonth": 2,
-    "seasonMonths": null,
-    "normalMonths": [
-      287,
-      300,
-      304,
-      305,
-      298,
-      297,
-      294,
-      291,
-      299,
-      296,
-      286,
-      291
-    ]
-  },
-  {
-    "key": "419-01",
-    "name": "참다래(키위)",
-    "unit": "10개",
-    "price": 9463,
-    "normal": null,
-    "minMonth": null,
-    "maxMonth": null,
     "seasonMonths": null,
     "normalMonths": null
   },
@@ -1263,34 +710,10 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "420-02",
     "name": "파인애플",
     "unit": "1개",
-    "price": 7273,
-    "normal": 7239,
+    "price": 6588,
+    "normal": 6702,
     "minMonth": 3,
     "maxMonth": 1,
-    "seasonMonths": null,
-    "normalMonths": [
-      6066,
-      6162,
-      5957,
-      6205,
-      6379,
-      6344,
-      5966,
-      6097,
-      6707,
-      6773,
-      6434,
-      6237
-    ]
-  },
-  {
-    "key": "421-03",
-    "name": "오렌지",
-    "unit": "10개",
-    "price": 16237,
-    "normal": null,
-    "minMonth": null,
-    "maxMonth": null,
     "seasonMonths": null,
     "normalMonths": null
   },
@@ -1298,58 +721,21 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "422-02",
     "name": "방울토마토",
     "unit": "1kg",
-    "price": 6357,
-    "normal": 10182,
+    "price": 6366,
+    "normal": 8552,
     "minMonth": 7,
     "maxMonth": 10,
     "seasonMonths": null,
-    "normalMonths": [
-      9122,
-      9339,
-      9825,
-      8460,
-      6519,
-      5890,
-      6758,
-      8861,
-      11676,
-      11183,
-      10023,
-      9260
-    ]
+    "normalMonths": null
   },
   {
     "key": "424-00",
     "name": "레몬",
     "unit": "10개",
-    "price": 10371,
-    "normal": 10261,
+    "price": 9249,
+    "normal": 10230,
     "minMonth": 10,
     "maxMonth": 1,
-    "seasonMonths": null,
-    "normalMonths": [
-      8910,
-      8968,
-      8818,
-      8809,
-      9153,
-      9305,
-      8816,
-      8547,
-      8543,
-      8499,
-      8499,
-      9143
-    ]
-  },
-  {
-    "key": "425-00",
-    "name": "체리",
-    "unit": "100g",
-    "price": 1923,
-    "normal": null,
-    "minMonth": null,
-    "maxMonth": null,
     "seasonMonths": null,
     "normalMonths": null
   },
@@ -1357,80 +743,57 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "428-00",
     "name": "망고",
     "unit": "1개",
-    "price": 4579,
-    "normal": 5713,
+    "price": 5738,
+    "normal": 5284,
     "minMonth": 4,
     "maxMonth": 9,
     "seasonMonths": null,
-    "normalMonths": [
-      5771,
-      5186,
-      4064,
-      3822,
-      3875,
-      3978,
-      4479,
-      6315,
-      6814,
-      6126,
-      5772,
-      5421
-    ]
+    "normalMonths": null
+  },
+  {
+    "key": "429-02",
+    "name": "블루베리",
+    "unit": "1kg",
+    "price": 12374,
+    "normal": null,
+    "minMonth": null,
+    "maxMonth": null,
+    "seasonMonths": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "normalMonths": null
   },
   {
     "key": "430-00",
     "name": "아보카도",
     "unit": "1개",
-    "price": 2196,
-    "normal": 2043,
+    "price": 1809,
+    "normal": 2002,
     "minMonth": 7,
     "maxMonth": 4,
     "seasonMonths": null,
-    "normalMonths": [
-      2022,
-      2125,
-      2269,
-      2223,
-      2139,
-      2107,
-      1826,
-      1696,
-      1880,
-      1888,
-      1866,
-      1978
-    ]
+    "normalMonths": null
   },
   {
     "key": "4301-21",
     "name": "한우 안심 1++등급",
     "unit": "100g",
-    "price": 19693,
-    "normal": 14833,
+    "price": 19633,
+    "normal": 14750,
     "minMonth": 2,
     "maxMonth": 11,
     "seasonMonths": null,
-    "normalMonths": [
-      17390,
-      16994,
-      17011,
-      16771,
-      16611,
-      16601,
-      16402,
-      16402,
-      17058,
-      17411,
-      17432,
-      17017
-    ]
+    "normalMonths": null
   },
   {
     "key": "4301-21-02",
     "name": "한우 안심 1+등급",
     "unit": "100g",
-    "price": 17545,
-    "normal": 13881,
+    "price": 17550,
+    "normal": 13496,
     "minMonth": 1,
     "maxMonth": 10,
     "seasonMonths": null,
@@ -1440,8 +803,8 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4301-21-03",
     "name": "한우 안심 1등급",
     "unit": "100g",
-    "price": 16186,
-    "normal": 13049,
+    "price": 16230,
+    "normal": 12658,
     "minMonth": 2,
     "maxMonth": 11,
     "seasonMonths": null,
@@ -1451,32 +814,19 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4301-22",
     "name": "한우 등심 1++등급",
     "unit": "100g",
-    "price": 16306,
-    "normal": 12915,
+    "price": 16249,
+    "normal": 12914,
     "minMonth": 1,
     "maxMonth": 11,
     "seasonMonths": null,
-    "normalMonths": [
-      14597,
-      14300,
-      13773,
-      13577,
-      13434,
-      14330,
-      14211,
-      14181,
-      14029,
-      14982,
-      15217,
-      14692
-    ]
+    "normalMonths": null
   },
   {
     "key": "4301-22-02",
     "name": "한우 등심 1+등급",
     "unit": "100g",
-    "price": 14035,
-    "normal": 11610,
+    "price": 14066,
+    "normal": 11244,
     "minMonth": 2,
     "maxMonth": 10,
     "seasonMonths": null,
@@ -1486,8 +836,8 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4301-22-03",
     "name": "한우 등심 1등급",
     "unit": "100g",
-    "price": 11889,
-    "normal": 9882,
+    "price": 11910,
+    "normal": 9398,
     "minMonth": 2,
     "maxMonth": 11,
     "seasonMonths": null,
@@ -1497,32 +847,19 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4301-36",
     "name": "한우 설도 1++등급",
     "unit": "100g",
-    "price": 5986,
-    "normal": 4580,
+    "price": 5991,
+    "normal": 4563,
     "minMonth": 2,
     "maxMonth": 8,
     "seasonMonths": null,
-    "normalMonths": [
-      5029,
-      5041,
-      4884,
-      5050,
-      5031,
-      5147,
-      5255,
-      5056,
-      5135,
-      5125,
-      4823,
-      4956
-    ]
+    "normalMonths": null
   },
   {
     "key": "4301-36-02",
     "name": "한우 설도 1+등급",
     "unit": "100g",
-    "price": 4961,
-    "normal": 4739,
+    "price": 4949,
+    "normal": 4655,
     "minMonth": 1,
     "maxMonth": 10,
     "seasonMonths": null,
@@ -1532,8 +869,8 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4301-36-03",
     "name": "한우 설도 1등급",
     "unit": "100g",
-    "price": 4951,
-    "normal": 4415,
+    "price": 4956,
+    "normal": 4349,
     "minMonth": 9,
     "maxMonth": 11,
     "seasonMonths": null,
@@ -1543,32 +880,19 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4301-40",
     "name": "한우 양지 1++등급",
     "unit": "100g",
-    "price": 7967,
-    "normal": 5952,
+    "price": 7993,
+    "normal": 5948,
     "minMonth": 1,
     "maxMonth": 11,
     "seasonMonths": null,
-    "normalMonths": [
-      6652,
-      6693,
-      6011,
-      6017,
-      6194,
-      6454,
-      6538,
-      6456,
-      6779,
-      6694,
-      6664,
-      6458
-    ]
+    "normalMonths": null
   },
   {
     "key": "4301-40-02",
     "name": "한우 양지 1+등급",
     "unit": "100g",
-    "price": 7174,
-    "normal": 6297,
+    "price": 7195,
+    "normal": 6181,
     "minMonth": 9,
     "maxMonth": 10,
     "seasonMonths": null,
@@ -1578,8 +902,8 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4301-40-03",
     "name": "한우 양지 1등급",
     "unit": "100g",
-    "price": 6879,
-    "normal": 5886,
+    "price": 6903,
+    "normal": 5807,
     "minMonth": 9,
     "maxMonth": 11,
     "seasonMonths": null,
@@ -1590,31 +914,18 @@ export const SEO_ITEMS: SeoItem[] = [
     "name": "한우 갈비 1++등급",
     "unit": "100g",
     "price": 8604,
-    "normal": 9314,
+    "normal": 9327,
     "minMonth": 2,
     "maxMonth": 10,
     "seasonMonths": null,
-    "normalMonths": [
-      7963,
-      7920,
-      8275,
-      8606,
-      8370,
-      8647,
-      7740,
-      7746,
-      8274,
-      8338,
-      8121,
-      8021
-    ]
+    "normalMonths": null
   },
   {
     "key": "4301-50-02",
     "name": "한우 갈비 1+등급",
     "unit": "100g",
     "price": 7557,
-    "normal": 7398,
+    "normal": 7747,
     "minMonth": 1,
     "maxMonth": 8,
     "seasonMonths": null,
@@ -1625,7 +936,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "name": "한우 갈비 1등급",
     "unit": "100g",
     "price": 7187,
-    "normal": 6736,
+    "normal": 7155,
     "minMonth": 4,
     "maxMonth": 11,
     "seasonMonths": null,
@@ -1635,128 +946,105 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4304-25",
     "name": "돼지고기 앞다리",
     "unit": "100g",
-    "price": 1581,
-    "normal": 1430,
+    "price": 1582,
+    "normal": 1439,
     "minMonth": 4,
     "maxMonth": 10,
     "seasonMonths": null,
-    "normalMonths": [
-      1419,
-      1351,
-      1352,
-      1349,
-      1409,
-      1435,
-      1476,
-      1460,
-      1484,
-      1474,
-      1445,
-      1462
-    ]
+    "normalMonths": null
   },
   {
     "key": "4304-27",
     "name": "돼지고기 삼겹살",
     "unit": "100g",
-    "price": 2666,
-    "normal": 2600,
+    "price": 2672,
+    "normal": 2624,
     "minMonth": 3,
     "maxMonth": 9,
     "seasonMonths": null,
-    "normalMonths": [
-      2548,
-      2424,
-      2338,
-      2456,
-      2691,
-      2804,
-      2803,
-      2724,
-      2795,
-      2813,
-      2656,
-      2647
-    ]
+    "normalMonths": null
   },
   {
     "key": "4304-28",
     "name": "돼지고기 갈비",
     "unit": "100g",
-    "price": 1546,
-    "normal": 1433,
+    "price": 1551,
+    "normal": 1429,
     "minMonth": 4,
     "maxMonth": 9,
     "seasonMonths": null,
-    "normalMonths": [
-      1422,
-      1413,
-      1360,
-      1367,
-      1403,
-      1418,
-      1434,
-      1423,
-      1515,
-      1496,
-      1460,
-      1433
-    ]
+    "normalMonths": null
   },
   {
     "key": "4304-68",
     "name": "돼지고기 목심",
     "unit": "100g",
-    "price": 2471,
-    "normal": 2366,
+    "price": 2472,
+    "normal": 2361,
     "minMonth": 3,
     "maxMonth": 9,
     "seasonMonths": null,
-    "normalMonths": [
-      2357,
-      2292,
-      2190,
-      2257,
-      2516,
-      2610,
-      2618,
-      2547,
-      2602,
-      2630,
-      2471,
-      2436
-    ]
+    "normalMonths": null
+  },
+  {
+    "key": "437-01",
+    "name": "키위",
+    "unit": "10개",
+    "price": 14873,
+    "normal": null,
+    "minMonth": null,
+    "maxMonth": null,
+    "seasonMonths": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "normalMonths": null
+  },
+  {
+    "key": "439-01",
+    "name": "만감 한라봉",
+    "unit": "5개",
+    "price": 14088,
+    "normal": null,
+    "minMonth": null,
+    "maxMonth": null,
+    "seasonMonths": [
+      12
+    ],
+    "normalMonths": null
+  },
+  {
+    "key": "439-02",
+    "name": "만감 천혜향",
+    "unit": "5개",
+    "price": 14722,
+    "normal": null,
+    "minMonth": null,
+    "maxMonth": null,
+    "seasonMonths": [
+      12
+    ],
+    "normalMonths": null
   },
   {
     "key": "4401-31",
     "name": "미국산 소고기 갈비",
     "unit": "100g",
-    "price": 4930,
-    "normal": 4351,
+    "price": 4933,
+    "normal": 4354,
     "minMonth": 9,
     "maxMonth": 12,
     "seasonMonths": null,
-    "normalMonths": [
-      4216,
-      4163,
-      4041,
-      4094,
-      4254,
-      4259,
-      4227,
-      4274,
-      4189,
-      4287,
-      4306,
-      4296
-    ]
+    "normalMonths": null
   },
   {
     "key": "4401-31-82",
     "name": "호주산 소고기 갈비",
     "unit": "100g",
     "price": 4431,
-    "normal": 4334,
+    "normal": 4223,
     "minMonth": 11,
     "maxMonth": 12,
     "seasonMonths": null,
@@ -1767,31 +1055,18 @@ export const SEO_ITEMS: SeoItem[] = [
     "name": "미국산 소고기 갈비살",
     "unit": "100g",
     "price": 5159,
-    "normal": 4325,
+    "normal": 4430,
     "minMonth": 5,
     "maxMonth": 11,
     "seasonMonths": null,
-    "normalMonths": [
-      4111,
-      4394,
-      4278,
-      4179,
-      4512,
-      4666,
-      4486,
-      4609,
-      4677,
-      4707,
-      4774,
-      4339
-    ]
+    "normalMonths": null
   },
   {
     "key": "4401-37-82",
     "name": "호주산 소고기 갈비살",
     "unit": "100g",
     "price": 5680,
-    "normal": 4501,
+    "normal": 4497,
     "minMonth": 12,
     "maxMonth": 10,
     "seasonMonths": null,
@@ -1801,150 +1076,72 @@ export const SEO_ITEMS: SeoItem[] = [
     "key": "4402-27",
     "name": "수입 돼지고기 삼겹살",
     "unit": "100g",
-    "price": 1539,
-    "normal": 1547,
+    "price": 1545,
+    "normal": 1526,
     "minMonth": 4,
     "maxMonth": 12,
     "seasonMonths": null,
-    "normalMonths": [
-      1471,
-      1459,
-      1468,
-      1473,
-      1506,
-      1460,
-      1470,
-      1498,
-      1483,
-      1487,
-      1493,
-      1509
-    ]
+    "normalMonths": null
   },
   {
     "key": "9901-24",
     "name": "닭고기 절단육",
     "unit": "1kg",
     "price": null,
-    "normal": 8312,
+    "normal": 7976,
     "minMonth": 12,
     "maxMonth": 4,
     "seasonMonths": null,
-    "normalMonths": [
-      8230,
-      8474,
-      8418,
-      8530,
-      8598,
-      8178,
-      8644,
-      8721,
-      9660,
-      8305,
-      8304,
-      8155
-    ]
+    "normalMonths": null
   },
   {
     "key": "9901-99",
     "name": "닭고기 육계",
     "unit": "1kg",
-    "price": 4969,
-    "normal": 5548,
+    "price": 4979,
+    "normal": 5510,
     "minMonth": 12,
     "maxMonth": 4,
     "seasonMonths": null,
-    "normalMonths": [
-      5688,
-      6050,
-      6032,
-      6074,
-      6026,
-      5768,
-      6156,
-      6046,
-      5792,
-      5585,
-      5428,
-      5340
-    ]
+    "normalMonths": null
   },
   {
     "key": "9903-21",
     "name": "계란 10구",
     "unit": "10구",
     "price": 4009,
-    "normal": 3532,
+    "normal": 3570,
     "minMonth": 3,
     "maxMonth": 6,
     "seasonMonths": null,
-    "normalMonths": [
-      4101,
-      3897,
-      5303,
-      3884,
-      3760,
-      3833,
-      3885,
-      4023,
-      4106,
-      4508,
-      4278,
-      4285
-    ]
+    "normalMonths": null
   },
   {
     "key": "9903-23",
     "name": "계란 30구",
     "unit": "30구",
     "price": 6918,
-    "normal": 6659,
+    "normal": 6688,
     "minMonth": 2,
     "maxMonth": 6,
     "seasonMonths": null,
-    "normalMonths": [
-      6673,
-      6701,
-      6580,
-      6828,
-      6902,
-      6937,
-      6841,
-      6958,
-      6748,
-      6896,
-      6769,
-      6882
-    ]
+    "normalMonths": null
   },
   {
     "key": "9908-01",
     "name": "우유",
     "unit": "1L",
-    "price": 2928,
-    "normal": 2959,
+    "price": 2929,
+    "normal": 2961,
     "minMonth": 5,
     "maxMonth": 9,
     "seasonMonths": null,
-    "normalMonths": [
-      2947,
-      2963,
-      3046,
-      3007,
-      2969,
-      2936,
-      2905,
-      2916,
-      2916,
-      2951,
-      2969,
-      2988
-    ]
+    "normalMonths": null
   }
 ];
 /** 이 파일을 만든 날(YYYYMMDD). 공유 카드 이미지 URL의 캐시 무효화에 쓴다 —
  *  카톡은 OG 이미지를 오래 캐싱해서 주소가 같으면 어제 가격이 계속 보인다. */
-export const SEO_BUILD_DAY = '20261220';
+export const SEO_BUILD_DAY = '20261221';
 export const SEO_BY_KEY: Record<string, SeoItem> = Object.fromEntries(SEO_ITEMS.map((i) => [i.key, i]));
 
 /** 레시피 상세를 정적으로 내리기 위한 목록. 주소는 순번이 아니라 제목 슬러그다. */
@@ -1954,123 +1151,123 @@ export interface SeoRecipe {
 }
 export const SEO_RECIPES: SeoRecipe[] = [
   {
-    "slug": "닭가슴살-두부선",
-    "title": "닭가슴살 두부선"
+    "slug": "토마토오리볶음",
+    "title": "토마토오리볶음"
   },
   {
-    "slug": "돼지고기-숙주덮밥",
-    "title": "돼지고기 숙주덮밥"
+    "slug": "단호박-양고기볶음",
+    "title": "단호박 양고기볶음"
   },
   {
-    "slug": "함박스테이크",
-    "title": "함박스테이크"
+    "slug": "고구마-찰-빵",
+    "title": "고구마 찰 빵"
   },
   {
-    "slug": "나가사키부대찌개",
-    "title": "나가사키부대찌개"
+    "slug": "콩가루-소보로",
+    "title": "콩가루 소보로"
+  },
+  {
+    "slug": "치즈-두부-튀김",
+    "title": "치즈 두부 튀김"
+  },
+  {
+    "slug": "고구마-김치",
+    "title": "고구마 김치"
+  },
+  {
+    "slug": "바질향이-향긋한-고구마-찰-바케트",
+    "title": "바질향이 향긋한 고구마 찰 바케트"
+  },
+  {
+    "slug": "고구마-공갈빵",
+    "title": "고구마 공갈빵"
+  },
+  {
+    "slug": "자색고구마-버터크림-빵",
+    "title": "자색고구마 버터크림 빵"
+  },
+  {
+    "slug": "토마토소스닭갈비",
+    "title": "토마토소스닭갈비"
   },
   {
     "slug": "꽃밥",
     "title": "꽃밥"
   },
   {
-    "slug": "닭고기채소스파게티",
-    "title": "닭고기채소스파게티"
-  },
-  {
-    "slug": "파프리카볶음밥",
-    "title": "파프리카볶음밥"
+    "slug": "김말이두부스테이크",
+    "title": "김말이두부스테이크"
   },
   {
     "slug": "토마토두루치기",
     "title": "토마토두루치기"
   },
   {
-    "slug": "완자된장국",
-    "title": "완자된장국"
+    "slug": "청국장볶음밥",
+    "title": "청국장볶음밥"
   },
   {
-    "slug": "굴림만두된장국",
-    "title": "굴림만두된장국"
+    "slug": "카레가자미조림",
+    "title": "카레가자미조림"
   },
   {
-    "slug": "닭고기라이스롤",
-    "title": "닭고기라이스롤"
+    "slug": "토마토카레-채소볶음밥",
+    "title": "토마토카레 채소볶음밥"
   },
   {
-    "slug": "수삼매운닭찜",
-    "title": "수삼매운닭찜"
+    "slug": "복분자소스를-곁들인-닭테린",
+    "title": "복분자소스를 곁들인 닭테린"
   },
   {
-    "slug": "닭고기또띠아",
-    "title": "닭고기또띠아"
+    "slug": "퀴노아닭가슴살샐러드",
+    "title": "퀴노아닭가슴살샐러드"
   },
   {
-    "slug": "카레탄두리치킨과-닭가슴살냉채",
-    "title": "카레탄두리치킨과 닭가슴살냉채"
+    "slug": "삼색샌드위치",
+    "title": "삼색샌드위치"
   },
   {
-    "slug": "닭고기월남쌈",
-    "title": "닭고기월남쌈"
+    "slug": "오렌지삼겹찜",
+    "title": "오렌지삼겹찜"
   },
   {
-    "slug": "카레닭-룰라이드",
-    "title": "카레닭 룰라이드"
+    "slug": "야채칩",
+    "title": "야채칩"
   },
   {
-    "slug": "닭강정",
-    "title": "닭강정"
+    "slug": "닭가슴살현미스테이크",
+    "title": "닭가슴살현미스테이크"
   },
   {
-    "slug": "초계탕과-사색곤약",
-    "title": "초계탕과 사색곤약"
+    "slug": "닭고기채소스파게티",
+    "title": "닭고기채소스파게티"
   },
   {
-    "slug": "양배추롤",
-    "title": "양배추롤"
+    "slug": "오징어김치찌개",
+    "title": "오징어김치찌개"
   },
   {
-    "slug": "백김치닭살샐러드",
-    "title": "백김치닭살샐러드"
+    "slug": "산나물된장찌개",
+    "title": "산나물된장찌개"
   },
   {
-    "slug": "삼계치킨롤",
-    "title": "삼계치킨롤"
+    "slug": "고구마두부스테이크",
+    "title": "고구마두부스테이크"
   },
   {
-    "slug": "머쉬룸-닭스테이크",
-    "title": "머쉬룸 닭스테이크"
+    "slug": "봄옷을-입은-닭",
+    "title": "봄옷을 입은 닭"
   },
   {
-    "slug": "치킨완자스프",
-    "title": "치킨완자스프"
+    "slug": "라이스버거떡갈비",
+    "title": "라이스버거떡갈비"
   },
   {
-    "slug": "양배추감자전",
-    "title": "양배추감자전"
+    "slug": "새우와스테이크",
+    "title": "새우와스테이크"
   },
   {
-    "slug": "코코넛밀크카레",
-    "title": "코코넛밀크카레"
-  },
-  {
-    "slug": "오색볶음면",
-    "title": "오색볶음면"
-  },
-  {
-    "slug": "맥적구이",
-    "title": "맥적구이"
-  },
-  {
-    "slug": "오렌지마리네이드-돼지고기",
-    "title": "오렌지마리네이드 돼지고기"
-  },
-  {
-    "slug": "견과류통삼겹살찜",
-    "title": "견과류통삼겹살찜"
-  },
-  {
-    "slug": "닭고기스테이크",
-    "title": "닭고기스테이크"
+    "slug": "파프리카-물김치",
+    "title": "파프리카 물김치"
   }
 ];
