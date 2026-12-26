@@ -350,7 +350,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "1개",
     "price": 1968,
     "normal": 2186,
-    "minMonth": 4,
+    "minMonth": 12,
     "maxMonth": 6,
     "seasonMonths": null,
     "normalMonths": null
@@ -394,7 +394,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "100g",
     "price": 2429,
     "normal": 1482,
-    "minMonth": 12,
+    "minMonth": 5,
     "maxMonth": 2,
     "seasonMonths": null,
     "normalMonths": null
@@ -624,7 +624,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "1개",
     "price": 2040,
     "normal": 2597,
-    "minMonth": 7,
+    "minMonth": 12,
     "maxMonth": 9,
     "seasonMonths": null,
     "normalMonths": null
@@ -894,7 +894,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "price": 7348,
     "normal": 6220,
     "minMonth": 9,
-    "maxMonth": 10,
+    "maxMonth": 12,
     "seasonMonths": null,
     "normalMonths": null
   },
@@ -1004,7 +1004,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "name": "만감 천혜향",
     "unit": "5개",
     "price": 14700,
-    "normal": 13563,
+    "normal": 14646,
     "minMonth": null,
     "maxMonth": null,
     "seasonMonths": [
