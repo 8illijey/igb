@@ -137,7 +137,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "1kg",
     "price": 4652,
     "normal": 4982,
-    "minMonth": 11,
+    "minMonth": 10,
     "maxMonth": 6,
     "seasonMonths": null,
     "normalMonths": null
@@ -339,7 +339,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "1개",
     "price": 1913,
     "normal": 2053,
-    "minMonth": 11,
+    "minMonth": 6,
     "maxMonth": 1,
     "seasonMonths": null,
     "normalMonths": null
@@ -362,7 +362,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "price": 3945,
     "normal": 4212,
     "minMonth": 4,
-    "maxMonth": 11,
+    "maxMonth": 12,
     "seasonMonths": null,
     "normalMonths": null
   },
@@ -383,8 +383,8 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "600g",
     "price": 17352,
     "normal": 16689,
-    "minMonth": 11,
-    "maxMonth": 8,
+    "minMonth": 1,
+    "maxMonth": 12,
     "seasonMonths": null,
     "normalMonths": null
   },
@@ -394,7 +394,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "100g",
     "price": 2314,
     "normal": 1349,
-    "minMonth": 5,
+    "minMonth": 10,
     "maxMonth": 2,
     "seasonMonths": null,
     "normalMonths": null
@@ -438,7 +438,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "100g",
     "price": 1986,
     "normal": 2656,
-    "minMonth": 11,
+    "minMonth": 8,
     "maxMonth": 3,
     "seasonMonths": null,
     "normalMonths": null
@@ -461,7 +461,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "price": 3354,
     "normal": 3371,
     "minMonth": 11,
-    "maxMonth": 1,
+    "maxMonth": 12,
     "seasonMonths": null,
     "normalMonths": null
   },
@@ -493,7 +493,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "1kg",
     "price": 31542,
     "normal": 31173,
-    "minMonth": 11,
+    "minMonth": 1,
     "maxMonth": 8,
     "seasonMonths": null,
     "normalMonths": null
@@ -543,7 +543,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "price": 2188,
     "normal": 1470,
     "minMonth": 7,
-    "maxMonth": 9,
+    "maxMonth": 12,
     "seasonMonths": null,
     "normalMonths": null
   },
@@ -570,7 +570,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "price": 3619,
     "normal": 1350,
     "minMonth": 8,
-    "maxMonth": 2,
+    "maxMonth": 12,
     "seasonMonths": null,
     "normalMonths": null
   },
@@ -602,7 +602,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "1kg",
     "price": 12306,
     "normal": 11099,
-    "minMonth": 2,
+    "minMonth": 11,
     "maxMonth": 6,
     "seasonMonths": null,
     "normalMonths": null
@@ -613,7 +613,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "1포기",
     "price": 2500,
     "normal": 3035,
-    "minMonth": 7,
+    "minMonth": 12,
     "maxMonth": 9,
     "seasonMonths": null,
     "normalMonths": null
@@ -635,7 +635,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "10개",
     "price": 17265,
     "normal": 27443,
-    "minMonth": 11,
+    "minMonth": 12,
     "maxMonth": 2,
     "seasonMonths": null,
     "normalMonths": null
@@ -712,7 +712,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "1개",
     "price": 7292,
     "normal": 7040,
-    "minMonth": 3,
+    "minMonth": 12,
     "maxMonth": 1,
     "seasonMonths": null,
     "normalMonths": null
@@ -784,7 +784,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "price": 19761,
     "normal": 15102,
     "minMonth": 2,
-    "maxMonth": 11,
+    "maxMonth": 12,
     "seasonMonths": null,
     "normalMonths": null
   },
