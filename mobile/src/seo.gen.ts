@@ -35,7 +35,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "price": 33044,
     "normal": 35250,
     "minMonth": 8,
-    "maxMonth": 10,
+    "maxMonth": 3,
     "seasonMonths": null,
     "normalMonths": null
   },
@@ -137,7 +137,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "1kg",
     "price": 4978,
     "normal": 4950,
-    "minMonth": 10,
+    "minMonth": 11,
     "maxMonth": 6,
     "seasonMonths": null,
     "normalMonths": null
@@ -158,7 +158,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "name": "가을배추",
     "unit": "1포기",
     "price": 2980,
-    "normal": 4867,
+    "normal": 4885,
     "minMonth": 11,
     "maxMonth": 9,
     "seasonMonths": null,
@@ -351,7 +351,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "price": 4189,
     "normal": 2988,
     "minMonth": 4,
-    "maxMonth": 12,
+    "maxMonth": 11,
     "seasonMonths": null,
     "normalMonths": null
   },
@@ -372,8 +372,8 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "600g",
     "price": 18575,
     "normal": 17121,
-    "minMonth": 1,
-    "maxMonth": 12,
+    "minMonth": 11,
+    "maxMonth": 8,
     "seasonMonths": null,
     "normalMonths": null
   },
@@ -383,7 +383,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "100g",
     "price": 2270,
     "normal": 1498,
-    "minMonth": 10,
+    "minMonth": 5,
     "maxMonth": 2,
     "seasonMonths": null,
     "normalMonths": null
@@ -427,7 +427,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "100g",
     "price": 2274,
     "normal": 2580,
-    "minMonth": 8,
+    "minMonth": 11,
     "maxMonth": 3,
     "seasonMonths": null,
     "normalMonths": null
@@ -450,7 +450,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "price": 3524,
     "normal": 3495,
     "minMonth": 11,
-    "maxMonth": 12,
+    "maxMonth": 1,
     "seasonMonths": null,
     "normalMonths": null
   },
@@ -482,7 +482,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "1kg",
     "price": 34578,
     "normal": 30386,
-    "minMonth": 1,
+    "minMonth": 11,
     "maxMonth": 8,
     "seasonMonths": null,
     "normalMonths": null
@@ -493,7 +493,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "1kg",
     "price": 14400,
     "normal": 13445,
-    "minMonth": 5,
+    "minMonth": 1,
     "maxMonth": 11,
     "seasonMonths": null,
     "normalMonths": null
@@ -532,7 +532,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "price": 2666,
     "normal": 1562,
     "minMonth": 7,
-    "maxMonth": 12,
+    "maxMonth": 9,
     "seasonMonths": null,
     "normalMonths": null
   },
@@ -559,7 +559,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "price": 3808,
     "normal": 1347,
     "minMonth": 8,
-    "maxMonth": 12,
+    "maxMonth": 2,
     "seasonMonths": null,
     "normalMonths": null
   },
@@ -591,7 +591,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "1kg",
     "price": 11993,
     "normal": 11393,
-    "minMonth": 11,
+    "minMonth": 2,
     "maxMonth": 6,
     "seasonMonths": null,
     "normalMonths": null
@@ -602,7 +602,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "1포기",
     "price": 2531,
     "normal": 2920,
-    "minMonth": 12,
+    "minMonth": 7,
     "maxMonth": 9,
     "seasonMonths": null,
     "normalMonths": null
@@ -624,7 +624,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "10개",
     "price": 15773,
     "normal": 28307,
-    "minMonth": 12,
+    "minMonth": 11,
     "maxMonth": 2,
     "seasonMonths": null,
     "normalMonths": null
@@ -680,7 +680,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "price": 6188,
     "normal": 7145,
     "minMonth": 11,
-    "maxMonth": 10,
+    "maxMonth": 2,
     "seasonMonths": null,
     "normalMonths": null
   },
@@ -701,7 +701,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "1개",
     "price": 6657,
     "normal": 8070,
-    "minMonth": 12,
+    "minMonth": 3,
     "maxMonth": 1,
     "seasonMonths": null,
     "normalMonths": null
@@ -849,7 +849,7 @@ export const SEO_ITEMS: SeoItem[] = [
     "unit": "100g",
     "price": 4829,
     "normal": 4407,
-    "minMonth": 1,
+    "minMonth": 9,
     "maxMonth": 10,
     "seasonMonths": null,
     "normalMonths": null
